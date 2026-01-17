@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://israel-lovers-from-usa-e4ae3340.zappy5.app/sitemap.xml
